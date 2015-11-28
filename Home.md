@@ -5,4 +5,4 @@ This research wiki is constructed according to a number of major research proble
 * [[How are decisions (such as requirements) computed using socio-technical algorithms/processes (action nets)?|Action-nets]]
 * [[How does artificial intelligence change the temporality of design processes?|Temporality-of-design]]
 
-Each of these overarching questions organize outlines, reflections, computational lab notes, reading notes (books & articles), and literature review tables.
+Each of these overarching questions organize outlines, reflections, computational lab notes, reading notes (books & articles), and literature review tables. It might be helpful to have a middle layer that organizes themes, tentative answers, and arguments.
